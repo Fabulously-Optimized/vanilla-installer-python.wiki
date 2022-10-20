@@ -1,2 +1,1 @@
-## The Wiki is not used at the moment.
-### Please open the [README.md](https://github.com/Fabulously-Optimized/vanilla-installer#readme) for tutorials and other information.
+<meta http-equiv="refresh" content="0; url=https://fabulously-optimized.github.io/vanilla-installer/">
