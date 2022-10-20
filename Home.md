@@ -1,1 +1,1 @@
-<meta http-equiv="refresh" content="0; url=https://fabulously-optimized.github.io/vanilla-installer/">
+Documentation will be hosted at https://fabulously-optimized.github.io/vanilla-installer.
