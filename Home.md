@@ -1,1 +1,1 @@
-Documentation will be hosted at https://fabulously-optimized.github.io/vanilla-installer.
+Read the wiki at https://fabulously-optimized.gitbook.io/vanilla-installer.
