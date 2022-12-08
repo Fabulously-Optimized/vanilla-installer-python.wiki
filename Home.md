@@ -1,1 +1,2 @@
-Read the wiki at https://fabulously-optimized.gitbook.io/vanilla-installer.
+# Notice
+The wiki/documentation can be found at https://fabulously-optimized.gitbook.io/vanilla-installer.
